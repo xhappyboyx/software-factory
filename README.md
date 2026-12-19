@@ -22,3 +22,6 @@ The current-state and open-work notes above describe the earlier planning stage.
 A separate local card-app prototype was built and previewed without changing Points Ledger. A storage subagent and an independent review subagent were visibly started in local Codex; their model assignments were not independently verified.
 A public GitHub repository has been created. Connecting this local history and setting up cloud execution are in progress. Persistent orchestration, unattended execution, phone handoff and voice delivery remain unverified.
 Do not commit personal backup data, browser data or credentials to the repository.
+
+## Future model compatibility
+Make the software factory compatible with Claude, Gemini and other models. Focus on making it work here first.
