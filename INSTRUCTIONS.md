@@ -20,3 +20,6 @@ Challenge assumptions and inspect correctness, security, privacy, accessibility,
 
 ## Provisional operating limits
 The design proposes at most three implementation and two review instances concurrently, with two repair attempts before escalation. These are starting heuristics, not verified platform limits or guaranteed automation. Adjust to actual availability and usage.
+
+## Usage review at task completion
+At the end of every task, review available OpenAI usage and limit information to help avoid excessive consumption. Summarize the observed usage, remaining allowance or relevant limits, and source and time where available. Flag significant use or an approaching limit and use the evidence to guide subsequent model and effort choices. If metrics, task attribution or limits are unavailable, say so explicitly rather than guessing. Do not weaken critical review solely to save usage.
