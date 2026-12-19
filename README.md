@@ -17,3 +17,8 @@ A reusable workflow for turning natural-language requirements into software, wit
 
 ## Open work
 Verify orchestration and model selection with observable evidence; validate phone handoff and recovery; establish a suitable workspace/repository and data-preservation plan; and agree on the first app's scope before implementation.
+## Status update (2026-12-19)
+The current-state and open-work notes above describe the earlier planning stage.
+A separate local card-app prototype was built and previewed without changing Points Ledger. A storage subagent and an independent review subagent were visibly started in local Codex; their model assignments were not independently verified.
+A public GitHub repository has been created. Connecting this local history and setting up cloud execution are in progress. Persistent orchestration, unattended execution, phone handoff and voice delivery remain unverified.
+Do not commit personal backup data, browser data or credentials to the repository.
