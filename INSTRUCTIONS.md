@@ -23,3 +23,5 @@ The design proposes at most three implementation and two review instances concur
 
 ## Usage review at task completion
 At the end of every task, review available OpenAI usage and limit information to help avoid excessive consumption. Summarize the observed usage, remaining allowance or relevant limits, and source and time where available. Flag significant use or an approaching limit and use the evidence to guide subsequent model and effort choices. If metrics, task attribution or limits are unavailable, say so explicitly rather than guessing. Do not weaken critical review solely to save usage.
+
+Summarize the usage review back to the user concisely in their preferred car/voice workflow when available. Do not imply that phone handoff or voice delivery is operational until verified.
